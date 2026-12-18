@@ -102,6 +102,9 @@ header nav .btn{padding:.7rem 1.25rem;opacity:1}
 .plat figure{position:relative;aspect-ratio:4/3;overflow:hidden;cursor:zoom-in}
 .plat figure img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
 .plat:hover figure img{transform:scale(1.07)}
+.plat figure.vide{cursor:default;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 30% 20%,#1a5c3f,var(--nuit));color:var(--or-clair)}
+.plat figure.vide span{font:italic 500 2.2rem Cormorant,serif}
+.plat figure.vide small{color:#a9c5b4;font-size:.85rem}
 .plat .badge{position:absolute;left:1rem;top:1rem;background:var(--hibiscus);color:#fff;font:600 .78rem Jost,sans-serif;letter-spacing:.04em;padding:.35rem .7rem;border-radius:999px}
 .plat .corps{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1}
 .plat h3{font:600 1.75rem/1.05 Cormorant,serif;color:var(--emeraude)}
@@ -207,12 +210,52 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
 .revele{opacity:0;transform:translateY(28px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
 .revele.vu{opacity:1;transform:none}
 
+
+/* Soupe joumou */
+.joumou{background:linear-gradient(120deg,#fff4dc,#ffe3a3);overflow:hidden}
+.joumou-grille{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(2.5rem,6vw,6rem);align-items:center}
+.etiquette-or{display:inline-block;background:var(--emeraude);color:var(--or-clair);font:600 .82rem Jost,sans-serif;letter-spacing:.06em;padding:.4rem .9rem;border-radius:999px;margin-bottom:1.2rem}
+.joumou .chapo{color:#5d4a1c}
+.joumou .btn{margin-top:2rem}
+.bol{justify-self:center;width:min(440px,80vw);aspect-ratio:1;border-radius:50%;overflow:hidden;border:10px solid #fff;box-shadow:0 30px 70px rgba(150,95,10,.35),0 0 0 2px var(--or)}
+.bol video{width:100%;height:100%;object-fit:cover;animation:tourne-bol 60s linear infinite}
+@keyframes tourne-bol{to{transform:rotate(360deg) scale(1.15)}}
+
+/* Duo de téléphones */
+.duo{position:relative;display:flex;justify-content:center;gap:1.4rem;align-items:flex-start}
+.duo .telephone{width:min(270px,42vw);justify-self:auto}
+.duo .telephone.deux{margin-top:4rem}
+
+/* Décors */
+.decors{background:var(--nuit);color:var(--blanc)}
+.decors .titre{color:var(--blanc)}
+.decors .chapo{color:#bcd4c4}
+.decors-tete{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:2.6rem}
+.decors-tete .chapo{margin:0}
+.scene{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:16/8;background:#000;box-shadow:0 40px 90px rgba(0,0,0,.5);outline:1px solid rgba(226,177,60,.35)}
+.scene video{width:100%;height:100%;object-fit:cover;transition:opacity .45s}
+.scene video.change{opacity:0}
+.scene::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 55%,rgba(4,20,13,.85));pointer-events:none}
+.scene-legende{position:absolute;left:clamp(1.2rem,3vw,2.4rem);bottom:clamp(1rem,3vw,2rem);z-index:2}
+.scene-legende b{display:block;font:600 clamp(1.8rem,3.4vw,2.8rem)/1 Cormorant,serif;color:var(--or-clair)}
+.scene-legende span{color:#d8e8dd;font-size:.98rem}
+.themes{display:grid;grid-template-columns:repeat(5,1fr);gap:.9rem;margin-top:1.2rem}
+.themes button{position:relative;border:0;padding:0;border-radius:16px;overflow:hidden;cursor:pointer;aspect-ratio:4/3;background:#000;outline:2px solid transparent;outline-offset:3px;transition:outline-color .25s,transform .25s}
+.themes button img{width:100%;height:100%;object-fit:cover;opacity:.65;transition:opacity .25s}
+.themes button span{position:absolute;left:.6rem;right:.6rem;bottom:.5rem;color:#fff;font:600 .86rem/1.2 Jost,sans-serif;text-align:left;text-shadow:0 1px 6px rgba(0,0,0,.8)}
+.themes button:hover img,.themes button[aria-selected=true] img{opacity:1}
+.themes button[aria-selected=true]{outline-color:var(--or);transform:translateY(-3px)}
+.decors-bas{display:grid;grid-template-columns:1.3fr .7fr;gap:3rem;margin-top:3.5rem;align-items:start}
+.decors .inventaire li{color:var(--blanc);border-top-color:#1d3b2c}
+
 @media (max-width:1000px){
   header nav{display:none}
   header nav.ouvert{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--nuit);border:1px solid rgba(226,177,60,.3);border-radius:20px;padding:1.6rem;gap:1.2rem;align-items:flex-start}
   .menu-btn{display:block}
   .heros{padding-top:7rem}
-  .heros-grille,.kremas-grille,.direct-grille,.salles-grille,.cheffe-grille,.resa-grille{grid-template-columns:1fr}
+  .heros-grille,.kremas-grille,.direct-grille,.salles-grille,.cheffe-grille,.resa-grille,.joumou-grille,.decors-bas{grid-template-columns:1fr}
+  .themes{grid-template-columns:repeat(3,1fr)}
+  .scene{aspect-ratio:4/3}
   .mur{height:420px;transform:rotate(-3deg) scale(1.05)}
   .cartes{grid-template-columns:1fr 1fr}
   .cheffe .portrait{justify-self:start;max-width:320px}
@@ -224,6 +267,8 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
   form{grid-template-columns:1fr}
   .inventaire{columns:1}
   .galerie{columns:2 140px;column-gap:10px}.galerie button{margin-bottom:10px}
+  .duo .telephone{width:46vw;padding:8px;border-radius:30px}.duo .telephone video{border-radius:22px}
+  .duo .telephone.deux{margin-top:2.5rem}
   .v-prec,.v-suiv{top:auto;bottom:1.2rem}
 }
 @media (prefers-reduced-motion:reduce){
@@ -242,7 +287,7 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
       <a href="#menu">Le buffet</a>
       <a href="#kremas">Kremas Lakay</a>
       <a href="#galerie">Galerie</a>
-      <a href="#salles">Salles</a>
+      <a href="#salles">Décors</a>
       <a href="#cheffe">Nadeige</a>
       <a href="#reserver" class="btn btn-or">Réserver une date</a>
     </nav>
@@ -281,8 +326,8 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
   </section>
 
   <div class="defile" aria-hidden="true"><div class="defile-piste">
-    <span>Riz noir ✦ Mac &amp; cheese ✦ Lasagne ✦ Viande en sauce ✦ Salade verte ✦ Salade de betterave ✦ Gâteau à l'ananas ✦ Kremas Lakay ✦ </span>
-    <span>Riz noir ✦ Mac &amp; cheese ✦ Lasagne ✦ Viande en sauce ✦ Salade verte ✦ Salade de betterave ✦ Gâteau à l'ananas ✦ Kremas Lakay ✦ </span>
+    <span>Riz noir ✦ Riz national ✦ Dinde en sauce ✦ Poulet barbecue ✦ Saumon ✦ Mac &amp; cheese ✦ Lasagne ✦ Soupe joumou ✦ Gâteau à l'ananas ✦ Kremas Lakay ✦ </span>
+    <span>Riz noir ✦ Riz national ✦ Dinde en sauce ✦ Poulet barbecue ✦ Saumon ✦ Mac &amp; cheese ✦ Lasagne ✦ Soupe joumou ✦ Gâteau à l'ananas ✦ Kremas Lakay ✦ </span>
   </div></div>
 
   <section id="menu">
@@ -292,12 +337,25 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
         <p class="chapo">Les plats que Nadeige sert à vos fêtes. Ajoutez vos préférés à votre buffet, puis envoyez votre demande en un clic.</p>
       </div>
       <div class="onglets" role="tablist" aria-label="Catégories du buffet">
-        <button role="tab" aria-selected="true" data-cat="chauds">Plats chauds</button>
-        <button role="tab" aria-selected="false" data-cat="riz">Riz et gratins</button>
+        <button role="tab" aria-selected="true" data-cat="viandes">Viandes et poissons</button>
+        <button role="tab" aria-selected="false" data-cat="riz">Riz</button>
+        <button role="tab" aria-selected="false" data-cat="gratins">Gratins</button>
         <button role="tab" aria-selected="false" data-cat="salades">Salades</button>
-        <button role="tab" aria-selected="false" data-cat="douceurs">Douceurs et boissons</button>
+        <button role="tab" aria-selected="false" data-cat="specialites">Spécialités et douceurs</button>
       </div>
       <div class="cartes" id="cartes" role="tabpanel"></div>
+    </div>
+  </section>
+
+  <section id="joumou" class="joumou">
+    <div class="cadre joumou-grille">
+      <div class="revele">
+        <span class="etiquette-or">Pour le Jour de l'An</span>
+        <h2 class="titre">La soupe<br><i>joumou</i></h2>
+        <p class="chapo">Le 1er janvier, on célèbre l'indépendance d'Haïti avec la soupe au giraumon. Commandez la vôtre pour bien commencer l'année en famille.</p>
+        <button class="btn btn-or ajout-joumou" type="button">Ajouter la soupe joumou à ma demande</button>
+      </div>
+      <div class="bol revele"><video src="img/nad/soupe-joumou-v.mp4" poster="img/nad/soupe-joumou.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Soupe joumou de Nicknak Traiteur"></video></div>
     </div>
   </section>
 
@@ -316,9 +374,14 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
 
   <section id="direct">
     <div class="cadre direct-grille">
-      <div class="telephone revele">
-        <video src="img/nad/buffet-tiktok.mp4" poster="img/nad/buffet-tiktok.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vidéo d'un buffet Nicknak Traiteur"></video>
-        <button class="son" type="button" aria-pressed="false">🔇 Son coupé</button>
+      <div class="duo revele">
+        <div class="telephone">
+          <video src="img/nad/buffet-reel.mp4" poster="img/nad/riz-national.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Tour d'un buffet Nicknak Traiteur"></video>
+        </div>
+        <div class="telephone deux">
+          <video src="img/nad/message.mp4" poster="img/nad/message.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Message vidéo de Nicknak Traiteur"></video>
+          <button class="son" type="button" aria-pressed="false">🔇 Son coupé</button>
+        </div>
       </div>
       <div class="revele">
         <h2 class="titre">En direct<br><i>du buffet</i></h2>
@@ -343,19 +406,23 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
     </div>
   </section>
 
-  <section id="salles">
-    <div class="cadre salles-grille">
-      <div class="salle-video revele">
-        <video src="img/nad/salle.mp4" poster="img/nad/salle.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Salle de réception décorée par Nicknak Traiteur"></video>
+  <section id="salles" class="decors">
+    <div class="cadre">
+      <div class="decors-tete revele">
+        <h2 class="titre">Des salles<br><i class="or-texte">qui éblouissent</i></h2>
+        <p class="chapo">Chaque fête a son thème. Choisissez une ambiance pour voir une salle décorée par Nicknak.</p>
       </div>
-      <div class="revele">
-        <h2 class="titre">Des salles<br><i>qui éblouissent</i></h2>
-        <p class="chapo">Vente et location de matériel : on habille votre salle de A à Z, du centre de table aux housses de chaises.</p>
+      <div class="scene revele">
+        <video id="scene-video" src="img/nad/deco-mariage.mp4" poster="img/nad/deco-mariage.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Salle décorée par Nicknak Traiteur"></video>
+        <div class="scene-legende"><b id="scene-titre">Mariage blanc et vert</b><span id="scene-texte">Housses blanches, rubans verts, trônes et lettres LOVE</span></div>
+      </div>
+      <div class="themes" role="tablist" aria-label="Thèmes de décor"></div>
+      <div class="decors-bas">
         <ul class="inventaire">
           <li>Nappes</li><li>Housses et rubans de chaises</li><li>Chemins et centres de table</li><li>Assiettes et couverts</li>
-          <li>Coupes et flûtes</li><li>Plats chauffants</li><li>Photobooth</li><li>Et bien plus encore</li>
+          <li>Coupes et flûtes</li><li>Plats chauffants</li><li>Chaises trône</li><li>Arches de ballons</li><li>Photobooth</li><li>Et bien plus encore</li>
         </ul>
-        <a href="#reserver" class="btn btn-vert">Réserver du matériel</a>
+        <div><p class="chapo" style="margin-top:0">Vente et location de matériel : on habille votre salle de A à Z.</p><a href="#reserver" class="btn btn-vert" style="margin-top:1.4rem">Réserver un décor</a></div>
       </div>
     </div>
   </section>
@@ -451,24 +518,33 @@ const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting
 document.querySelectorAll('.revele').forEach(el => io.observe(el));
 
 const MENU = {
-  chauds: [
-    {k:'Viande en sauce', kr:'avec oignons et poivrons', d:'Viande mijotée longuement dans une sauce créole, garnie d\'oignons et de poivrons colorés.', img:'viande-sauce', badge:'Populaire'},
-    {k:'Poulet frit', kr:'doré et croustillant', d:'Morceaux bien assaisonnés et frits jusqu\'à être dorés. Un incontournable du buffet.', img:'poulet-frit'},
-    {k:'Poisson', kr:'assaisonné à l\'haïtienne', d:'Poisson bien relevé, servi chaud au buffet.', img:'buffet', pos:'80% 50%'},
-    {k:'Tofu et noix', kr:'option végétarienne', d:'Un plat coloré au tofu, aux noix, aux poivrons et aux oignons, pour vos invités végétariens.', img:'buffet', pos:'52% 50%', badge:'Végé'}
+  viandes: [
+    {k:'Viande en sauce', kr:'oignons et poivrons', d:'Viande mijotée longuement dans une sauce créole, garnie d\'oignons et de poivrons colorés.', img:'viande-sauce', badge:'Populaire'},
+    {k:'Dinde en sauce', kr:'sauce créole', d:'Morceaux de dinde dorés puis mijotés dans une sauce créole parfumée.', img:'dinde-sauce'},
+    {k:'Poulet frit', kr:'doré et croustillant', d:'Morceaux bien assaisonnés, frits jusqu\'à être dorés, servis avec des oignons.', img:'poulet-frit-oignons'},
+    {k:'Poulet barbecue', kr:'glacé et caramélisé', d:'Poulet laqué à la sauce barbecue, tendre et légèrement sucré.', img:null},
+    {k:'Saumon', kr:'en sauce', d:'Saumon assaisonné à l\'haïtienne, servi chaud au buffet.', img:'buffet', pos:'80% 50%'},
+    {k:'Poisson entier', kr:'mariné à l\'épis', d:'Poissons entiers marinés aux fines herbes et à l\'épis avant la cuisson.', img:'poisson'}
   ],
   riz: [
     {k:'Riz noir', kr:'diri djon djon', d:'Le riz aux champignons noirs haïtiens, parfumé et généreux. La fierté de toutes les fêtes.', img:'riz-noir', badge:'Signature'},
-    {k:'Riz blanc', kr:'nature', d:'Riz blanc bien cuit, pour accompagner les plats en sauce.', img:'buffet', pos:'28% 50%'},
+    {k:'Riz national', kr:'diri kole ak pwa', d:'Le riz collé aux haricots rouges, le classique de toutes les tables haïtiennes.', img:'riz-national'},
+    {k:'Riz blanc', kr:'nature', d:'Riz blanc bien cuit, pour accompagner les plats en sauce.', img:'riz-blanc'}
+  ],
+  gratins: [
     {k:'Mac & cheese', kr:'makawoni o graten', d:'Pâtes gratinées au fromage fondant, dorées au four. Les enfants comme les grands en redemandent.', img:'mac-cheese'},
-    {k:'Lasagne', kr:'gratinée au four', d:'Lasagne à la viande et à la sauce tomate, sous une épaisse couche de fromage doré.', img:'lasagne'}
+    {k:'Lasagne à la viande', kr:'gratinée au four', d:'Lasagne à la viande et à la sauce tomate, sous une épaisse couche de fromage doré.', img:'lasagne'},
+    {k:'Lasagne végé', kr:'sans viande', d:'Toute la gourmandise de la lasagne gratinée, en version végétarienne.', img:'lasagne-2', badge:'Végé'}
   ],
   salades: [
     {k:'Salade verte', kr:'tomates et oignons', d:'Laitue croquante, tomates, carottes et oignons rouges, montée en grand plateau.', img:'salade-verte'},
     {k:'Salade de betterave', kr:'salade russe', d:'Betteraves et légumes en dés dans une sauce crémeuse, garnis de persil.', img:'salades', pos:'85% 50%'},
-    {k:'Plateau de crudités', kr:'frais et coloré', d:'Laitue, carottes, poivrons verts et rouges et tomates, prêts à servir.', img:'crudites'}
+    {k:'Concombres et carottes', kr:'frais et croquant', d:'Rondelles de concombre et petites carottes, servies bien fraîches.', img:'salade-concombre'},
+    {k:'Plateau de crudités', kr:'coloré', d:'Laitue, carottes, poivrons verts et rouges et tomates, prêts à servir.', img:'crudites'}
   ],
-  douceurs: [
+  specialites: [
+    {k:'Soupe joumou', kr:'tradition du 1er janvier', d:'La soupe au giraumon de l\'indépendance haïtienne, pour bien commencer l\'année.', img:'soupe-joumou', badge:'Jour de l\'An'},
+    {k:'Tofu et noix', kr:'option végétarienne', d:'Un plat coloré au tofu, aux noix, aux poivrons et aux oignons.', img:'buffet', pos:'52% 50%', badge:'Végé'},
     {k:'Gâteau renversé à l\'ananas', kr:'aux raisins et cerises', d:'Gâteau moelleux couronné de tranches d\'ananas caramélisées, de raisins et de cerises.', img:'gateau-ananas', badge:'Dessert'},
     {k:'Kremas Lakay', kr:'la boisson de la maison', d:'La crème festive haïtienne de Nicknak, à la noix de coco, à la cannelle et à la muscade.', img:'kremas', badge:'Nouveau'}
   ]
@@ -480,11 +556,13 @@ function rendre(cat){
   MENU[cat].forEach(p => {
     const el = document.createElement('article');
     el.className = 'plat';
-    el.innerHTML = `<figure><img src="img/nad/${p.img}.jpg" alt="${p.k}" loading="lazy" style="object-position:${p.pos||'50% 50%'}">${p.badge?`<span class="badge">${p.badge}</span>`:''}</figure>
+    const fig = p.img ? `<figure><img src="img/nad/${p.img}.jpg" alt="${p.k}" loading="lazy" style="object-position:${p.pos||'50% 50%'}">${p.badge?`<span class="badge">${p.badge}</span>`:''}</figure>`
+                      : `<figure class="vide"><span>${p.k}</span><small>Photo à venir</small></figure>`;
+    el.innerHTML = `${fig}
       <div class="corps"><h3>${p.k}</h3><span class="kr">${p.kr}</span><p>${p.d}</p>
       <button class="ajout" type="button" aria-pressed="${choix.has(p.k)}">${choix.has(p.k)?'✓ Dans mon buffet':'+ Ajouter au buffet'}</button></div>`;
     el.querySelector('.ajout').addEventListener('click', () => basculer(p.k));
-    el.querySelector('figure').addEventListener('click', () => ouvrir(`img/nad/${p.img}.jpg`, p.k));
+    if (p.img) el.querySelector('figure').addEventListener('click', () => ouvrir(`img/nad/${p.img}.jpg`, p.k));
     cartes.appendChild(el);
   });
 }
@@ -501,12 +579,34 @@ function basculer(k){
   choix.forEach(x => { const b = document.createElement('button'); b.type = 'button'; b.textContent = x + ' ×'; b.setAttribute('aria-label', 'Retirer ' + x); b.onclick = () => basculer(x); chL.appendChild(b); });
   rendre(document.querySelector('.onglets [aria-selected=true]').dataset.cat);
   document.querySelector('.ajout-kremas').textContent = choix.has('Kremas Lakay') ? '✓ Kremas Lakay ajouté' : 'Ajouter Kremas Lakay à ma demande';
+  const bj = document.querySelector('.ajout-joumou'); if (bj) bj.textContent = choix.has('Soupe joumou') ? '✓ Soupe joumou ajoutée' : 'Ajouter la soupe joumou à ma demande';
 }
 document.querySelector('.ajout-kremas').addEventListener('click', () => basculer('Kremas Lakay'));
-rendre('chauds');
+rendre('viandes');
 new IntersectionObserver(([e]) => { plateau.style.visibility = e.isIntersecting ? 'hidden' : ''; }).observe(document.getElementById('reserver'));
 
-const vid = document.querySelector('.telephone video'), son = document.querySelector('.son');
+
+const THEMES = [
+  ['deco-mariage','Mariage blanc et vert','Housses blanches, rubans verts, trônes et lettres LOVE'],
+  ['deco-gateau','Table du gâteau','Gâteau de mariage, fleurs blanches et lumières douces'],
+  ['deco-noir-or','Anniversaire noir et or','Nappes noires, rubans dorés et trône blanc'],
+  ['deco-vert','Vert lime et doré','Assiettes à bord doré et centres de table fleuris'],
+  ['deco-bleu','50 ans bleu et argent','Bleu royal, argent et centres de table en cristal']
+];
+const sv = document.getElementById('scene-video'), st = document.getElementById('scene-titre'), sx = document.getElementById('scene-texte'), th = document.querySelector('.themes');
+THEMES.forEach(([f,t,d], i) => {
+  const b = document.createElement('button'); b.type = 'button'; b.setAttribute('role','tab'); b.setAttribute('aria-selected', i === 0);
+  b.innerHTML = `<img src="img/nad/${f}.jpg" alt="" loading="lazy"><span>${t}</span>`;
+  b.addEventListener('click', () => {
+    th.querySelectorAll('button').forEach(x => x.setAttribute('aria-selected', x === b));
+    sv.classList.add('change');
+    setTimeout(() => { sv.src = `img/nad/${f}.mp4`; sv.poster = `img/nad/${f}.jpg`; sv.play().catch(()=>{}); st.textContent = t; sx.textContent = d; sv.classList.remove('change'); }, 300);
+  });
+  th.appendChild(b);
+});
+document.querySelector('.ajout-joumou').addEventListener('click', () => basculer('Soupe joumou'));
+
+const vid = document.querySelector('.telephone.deux video'), son = document.querySelector('.son');
 son.addEventListener('click', () => { vid.muted = !vid.muted; son.setAttribute('aria-pressed', !vid.muted); son.textContent = vid.muted ? '🔇 Son coupé' : '🔊 Son activé'; });
 
 const PHOTOS = [
@@ -514,7 +614,10 @@ const PHOTOS = [
   ['lasagne','Lasagne gratinée'],['viande-sauce','Viande en sauce'],['salade-verte','Salade verte'],
   ['mac-riznoir','Mac & cheese et riz noir'],['gateau-ananas','Gâteau renversé à l\'ananas'],['poulet-frit','Poulet frit'],
   ['riz-noir','Riz noir'],['salades','Salade verte et salade de betterave'],['crudites','Plateau de crudités'],
-  ['mac-cheese','Mac & cheese'],['salade-tomates','Salade aux tomates'],['kremas','Kremas Lakay']
+  ['mac-cheese','Mac & cheese'],['salade-tomates','Salade aux tomates'],['kremas','Kremas Lakay'],
+  ['riz-national','Riz national'],['dinde-sauce','Dinde en sauce'],['viande-oignons','Viande aux oignons'],['poulet-frit-oignons','Poulet frit'],
+  ['lasagne-2','Lasagne'],['salade-concombre','Concombres et carottes'],['riz-blanc','Riz blanc'],['poisson','Poissons marinés'],
+  ['deco-vert','Table vert lime et doré'],['deco-bleu','Décor 50 ans bleu et argent'],['deco-noir-or','Anniversaire noir et or'],['chaise-trone','Chaise trône']
 ];
 const gg = document.getElementById('galerie-grille');
 PHOTOS.forEach(([f,t], i) => {
