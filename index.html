@@ -3,455 +3,354 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nicknak Traiteur | Traiteur haïtien et location de matériel à Montréal</title>
-<meta name="description" content="Nicknak Traiteur : service traiteur aux saveurs authentiques d'Haïti et location de matériel pour mariages, baptêmes, anniversaires, graduations, funérailles et événements corporatifs à Montréal et environs. 514-566-5512.">
-<meta property="og:title" content="Nicknak Traiteur | La différence !">
-<meta property="og:description" content="Service traiteur haïtien et location de matériel pour vos événements à Montréal et environs.">
-<meta property="og:image" content="img/affiche.jpg">
-<meta name="theme-color" content="#0f3b26">
+<title>Nicknak Traiteur | Saveur authentique d'Haïti, Montréal</title>
+<meta name="description" content="Nicknak Traiteur : cuisine haïtienne et location de matériel pour mariages, baptêmes, anniversaires, réceptions, funérailles et événements corporatifs à Montréal et environs. 514-566-5512.">
+<meta property="og:title" content="Nicknak Traiteur | La différence">
+<meta property="og:description" content="Cuisine haïtienne et arts de la table pour vos événements, à Montréal et environs.">
+<meta property="og:image" content="img/plats.jpg">
+<meta name="theme-color" content="#f2f1ea">
 <link rel="icon" href="img/logo.jpg">
-<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face{font-family:Fraunces;src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
-@font-face{font-family:Fraunces;src:url(fonts/fraunces-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
-@font-face{font-family:"DM Sans";src:url(fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-style:normal;font-display:swap}
-@font-face{font-family:"Dancing Script";src:url(fonts/dancing-script.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant.woff2) format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:Cormorant;src:url(fonts/cormorant-italic.woff2) format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:Jost;src:url(fonts/jost.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+
 :root{
-  --foret:#0f3b26;
-  --feuille:#1f6b45;
-  --menthe:#e6f0e8;
-  --or:#d4a937;
-  --or-pale:#f1dc9b;
-  --lin:#fcfbf6;
-  --encre:#13241a;
-  --gris:#4f5f55;
-  --scallop: radial-gradient(circle at 50% 0, transparent 13px, #000 14px) 0 0/28px 100% repeat-x;
+  --papier:#f2f1ea;
+  --encre:#13271c;
+  --foret:#173a28;
+  --mousse:#5d7364;
+  --laiton:#a8843a;
+  --filet:#d8d6c9;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;overflow-x:hidden}
-body{font-family:"DM Sans",system-ui,sans-serif;color:var(--encre);background:var(--lin);font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
-img{max-width:100%;display:block}
+html{scroll-behavior:smooth}
+body{background:var(--papier);color:var(--encre);font:400 1.0625rem/1.75 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
 a{color:inherit}
-:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:6px}
-.wrap{width:min(1180px,90%);margin:auto}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.05;letter-spacing:-.01em}
-h2{font-size:clamp(2.3rem,5vw,3.8rem);font-variation-settings:"opsz" 144}
-.signature{font-family:"Dancing Script",cursive;font-weight:700;color:var(--or)}
-.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;border-radius:999px;font:700 1rem "DM Sans",sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
-.btn-or{background:var(--or);color:var(--foret)}
-.btn-or:hover{background:var(--or-pale)}
-.btn-trait{border-color:rgba(255,255,255,.55);color:#fff}
-.btn-trait:hover{border-color:#fff;background:rgba(255,255,255,.08)}
-.btn-vert{background:var(--foret);color:#fff}
-.btn-vert:hover{background:var(--feuille)}
-.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+:focus-visible{outline:1px solid var(--laiton);outline-offset:5px}
+.cadre{width:min(1240px,90%);margin-inline:auto}
+.etroit{width:min(720px,88%);margin-inline:auto}
 
-.feston{height:28px;background:var(--foret);-webkit-mask:var(--scallop);mask:var(--scallop)}
-.feston.bas{transform:scaleY(-1)}
+.barre{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:1.6rem 0;font-size:.95rem;letter-spacing:.04em;position:relative}
+.barre nav{display:flex;gap:2.2rem}
+.barre nav a,.barre .droite a{text-decoration:none;position:relative}
+.barre nav a::after{content:"";position:absolute;left:0;right:100%;bottom:-3px;height:1px;background:currentColor;transition:right .35s ease}
+.barre nav a:hover::after{right:0}
+.sigle{text-decoration:none;text-align:center;line-height:1}
+.sigle img{width:46px;height:46px;border-radius:50%;margin:0 auto .5rem;filter:saturate(.85)}
+.sigle span{font:500 1.55rem Cormorant,serif;letter-spacing:.32em;margin-right:-.32em}
+.droite{display:flex;justify-content:flex-end;gap:1.6rem;align-items:center}
+.reserver{border:1px solid var(--encre);padding:.6rem 1.3rem;border-radius:2px;transition:background .3s,color .3s}
+.reserver:hover{background:var(--encre);color:var(--papier)}
+.menu-btn{display:none;background:none;border:0;font:inherit;letter-spacing:.04em;cursor:pointer;color:inherit}
 
-header{position:absolute;inset:0 0 auto;z-index:20;color:#fff}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:1.4rem 0;position:relative}
-.marque{display:flex;align-items:center;gap:.8rem;text-decoration:none}
-.marque img{width:54px;height:54px;border-radius:50%;background:#fff;border:2px solid var(--or)}
-.marque span{font-family:Fraunces,serif;font-size:1.35rem;font-weight:600;line-height:1}
-.marque small{display:block;font:500 .8rem "DM Sans",sans-serif;color:var(--or-pale);margin-top:.2rem}
-nav ul{display:flex;gap:2rem;list-style:none;align-items:center}
-nav a{text-decoration:none;font-weight:500;font-size:.98rem}
-nav a:not(.btn):hover{color:var(--or-pale)}
-nav .btn{padding:.65rem 1.2rem}
-.burger{display:none;background:none;border:0;color:#fff;cursor:pointer;padding:.4rem}
-.burger svg{width:30px;height:30px;stroke:currentColor}
+.ouverture{padding:3.5rem 0 0;text-align:center}
+.ouverture .dessus{font:italic 400 clamp(1.25rem,2vw,1.6rem) Cormorant,serif;color:var(--mousse)}
+.mot{font:300 clamp(5rem,19.5vw,19rem)/.8 Cormorant,serif;letter-spacing:-.02em;margin:.25em 0 .08em;color:var(--foret)}
+.mot span{display:inline-block;opacity:0;transform:translateY(.15em);animation:lever 1.4s cubic-bezier(.16,.8,.2,1) forwards}
+.mot span:nth-child(2){animation-delay:.07s}.mot span:nth-child(3){animation-delay:.14s}.mot span:nth-child(4){animation-delay:.21s}
+.mot span:nth-child(5){animation-delay:.28s}.mot span:nth-child(6){animation-delay:.35s}.mot span:nth-child(7){animation-delay:.42s}
+@keyframes lever{to{opacity:1;transform:none}}
+.panorama{position:relative;overflow:hidden;aspect-ratio:3.4/1;opacity:0;animation:apparaitre 1.6s .55s ease forwards}
+.panorama img{width:100%;height:100%;object-fit:cover;object-position:50% 55%}
+@keyframes apparaitre{to{opacity:1}}
+.sous-panorama{display:flex;justify-content:space-between;gap:2rem;padding:1.1rem 0 0;font-size:.9rem;color:var(--mousse);letter-spacing:.03em}
 
-.hero{background:var(--foret);color:#fff;position:relative;overflow:hidden;padding:8.5rem 0 3rem}
-.hero::before{content:"";position:absolute;inset:0;background:
-  radial-gradient(60rem 40rem at 85% 30%,rgba(31,107,69,.85),transparent 60%),
-  radial-gradient(circle,rgba(212,169,55,.16) 1.5px,transparent 2px) 0 0/26px 26px;pointer-events:none}
-.hero-grid{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
-.hero .lieu{color:var(--or-pale);font-weight:500;font-size:1.05rem;margin-bottom:.6rem}
-.hero h1{font-size:clamp(4.6rem,12vw,10rem);font-weight:900;letter-spacing:-.045em;line-height:.85;font-variation-settings:"opsz" 144;margin-left:-.05em}
-.hero h1 .t{display:block;font-size:.36em;font-weight:400;font-style:italic;letter-spacing:-.01em;color:var(--or-pale);margin:.25em 0 0 .12em}
-.hero .signature{font-size:clamp(2rem,4vw,2.9rem);display:block;margin:1.1rem 0 1.3rem;transform:rotate(-3deg);transform-origin:left}
-.hero p.texte{max-width:34rem;font-size:1.15rem;color:#dcebe1;margin-bottom:2.2rem}
-.ctas{display:flex;gap:.9rem;flex-wrap:wrap}
+section{padding:clamp(6rem,12vw,10rem) 0}
+.manifeste{text-align:center}
+.manifeste p{font:400 clamp(1.9rem,3.6vw,3.1rem)/1.22 Cormorant,serif;color:var(--foret)}
+.manifeste p em{color:var(--laiton)}
+.ornement{width:64px;height:auto;margin:0 auto 2.6rem;color:var(--laiton)}
 
-.portrait{position:relative;justify-self:center;width:min(400px,78vw)}
-.arche{aspect-ratio:3/4.3;border-radius:999px 999px 28px 28px;overflow:hidden;border:6px solid var(--or);background:var(--feuille);box-shadow:0 40px 80px rgba(0,0,0,.45)}
-.arche img{width:100%;height:100%;object-fit:cover;object-position:50% 8%}
-.sceau{position:absolute;left:-3.8rem;bottom:2.5rem;width:150px;height:150px}
-.sceau .anneau{position:absolute;inset:0;width:100%;height:100%;animation:tourne 28s linear infinite}
-.sceau .anneau text{font:700 10.5px "DM Sans",sans-serif;letter-spacing:2.4px;fill:var(--foret)}
-.sceau img{position:absolute;inset:34px;border-radius:50%;width:82px;height:82px;border:3px solid var(--foret)}
-@keyframes tourne{to{transform:rotate(360deg)}}
-.legende{position:absolute;right:-1rem;top:2.2rem;background:var(--lin);color:var(--foret);border-radius:18px;padding:.75rem 1rem;font:600 1.05rem Fraunces,serif;box-shadow:0 18px 40px rgba(0,0,0,.3);transform:rotate(4deg)}
-.legende small{display:block;font:500 .78rem "DM Sans",sans-serif;color:var(--gris)}
+.titre{font:300 clamp(2.8rem,6vw,5.4rem)/1 Cormorant,serif;color:var(--foret);letter-spacing:-.01em}
+.titre i{font-weight:400}
+.chapo{color:var(--mousse);max-width:34rem;margin-top:1.4rem}
 
-.atouts{position:relative;display:flex;flex-wrap:wrap;gap:.6rem 2.4rem;margin-top:4rem;padding-top:1.6rem;border-top:1px dashed rgba(241,220,155,.35);color:#cfe2d6;font-size:.98rem}
-.atouts b{color:var(--or-pale);font-weight:700}
+.carte{background:#fbfaf5;border:1px solid var(--filet);padding:clamp(3rem,7vw,5.5rem) clamp(1.5rem,6vw,5rem);text-align:center;position:relative}
+.carte::before{content:"";position:absolute;inset:10px;border:1px solid var(--filet);pointer-events:none}
+.carte .titre{margin-bottom:.6rem}
+.carte .chapo{margin:0 auto 3.5rem}
+.plat{padding:1.9rem 0;border-top:1px solid var(--filet)}
+.plat:last-of-type{border-bottom:1px solid var(--filet)}
+.plat h3{font:500 clamp(1.6rem,2.6vw,2.1rem)/1.1 Cormorant,serif;color:var(--foret)}
+.plat p{color:var(--mousse);max-width:30rem;margin:.45rem auto 0;font-size:1rem}
+.plat .note{font:italic 400 1.15rem Cormorant,serif;color:var(--laiton);display:block;margin-top:.3rem}
+.carte .bas-carte{margin-top:3rem;font:italic 400 1.3rem Cormorant,serif;color:var(--mousse)}
 
-.charge > *{opacity:0;transform:translateY(18px);animation:entre .9s cubic-bezier(.2,.7,.2,1) forwards}
-.charge > *:nth-child(2){animation-delay:.12s}.charge > *:nth-child(3){animation-delay:.24s}.charge > *:nth-child(4){animation-delay:.36s}.charge > *:nth-child(5){animation-delay:.48s}
-@keyframes entre{to{opacity:1;transform:none}}
+.galerie-tete{display:flex;justify-content:space-between;align-items:end;gap:3rem;margin-bottom:4rem;flex-wrap:wrap}
+.galerie{display:grid;grid-template-columns:repeat(6,1fr);gap:1.6rem;align-items:start}
+.galerie figure:nth-child(even){margin-top:4.5rem}
+.galerie img{width:100%;aspect-ratio:5/6;object-fit:cover;filter:saturate(.9) contrast(1.02)}
+.galerie figure:nth-child(odd) img{border-radius:999px 999px 0 0}
+.galerie figcaption{display:flex;flex-direction:column;margin-top:.9rem;border-top:1px solid var(--filet);padding-top:.7rem}
+.galerie figcaption b{font:500 1.45rem Cormorant,serif;color:var(--foret)}
+.galerie figcaption span{font-size:.88rem;color:var(--mousse)}
 
-section{padding:6.5rem 0}
-.intro{max-width:40rem;margin-bottom:3.5rem}
-.intro .signature{font-size:1.9rem;display:block;margin-bottom:.4rem}
-.intro h2{color:var(--foret);margin-bottom:1rem}
-.intro p{color:var(--gris);font-size:1.12rem}
+.cheffe{background:var(--foret);color:#e9ece3}
+.cheffe-grille{display:grid;grid-template-columns:5fr 7fr;gap:clamp(3rem,7vw,7rem);align-items:center}
+.cheffe .portrait{max-width:380px;justify-self:end}
+.cheffe .portrait img{width:100%;aspect-ratio:3/4.2;object-fit:cover;object-position:50% 10%;filter:saturate(.92)}
+.cheffe .portrait figcaption{margin-top:.9rem;font-size:.88rem;color:#a9b8ac;letter-spacing:.03em}
+.cheffe .titre{color:#f2f1ea}
+.cheffe blockquote{font:italic 400 clamp(1.7rem,2.8vw,2.4rem)/1.25 Cormorant,serif;color:#d9c08a;margin:2.4rem 0;padding-left:1.6rem;border-left:1px solid var(--laiton)}
+.cheffe p{color:#c7d2c8;max-width:34rem;margin-bottom:1rem}
+.cheffe .nom{margin-top:2.4rem;font:500 1.6rem Cormorant,serif;color:#f2f1ea}
+.cheffe .nom small{display:block;font:400 .9rem Jost,sans-serif;color:#a9b8ac;margin-top:.2rem}
 
-.carte-menu{display:grid;grid-template-columns:1.1fr .9fr;gap:4.5rem;align-items:start}
-.plats-ligne{list-style:none}
-.plats-ligne li{padding:1.35rem 0;border-bottom:1px solid #e3e6dc}
-.plats-ligne li:first-child{padding-top:0}
-.ligne{display:flex;align-items:baseline;gap:.8rem}
-.ligne h3{font-size:1.65rem;color:var(--foret);white-space:nowrap}
-.ligne .points{flex:1;border-bottom:3px dotted var(--or);transform:translateY(-.3rem);min-width:2rem}
-.ligne em{font:italic 400 1.05rem Fraunces,serif;color:var(--feuille);white-space:nowrap}
-.plats-ligne p{color:var(--gris);margin-top:.35rem;max-width:34rem}
-.assiette{position:sticky;top:2rem}
-.assiette .photo{border-radius:28px;overflow:hidden;aspect-ratio:5/4;box-shadow:0 30px 60px rgba(15,59,38,.25)}
-.assiette .photo img{width:100%;height:100%;object-fit:cover;object-position:45% 60%}
-.assiette figcaption{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;margin-top:1.2rem;color:var(--gris);font-size:.95rem}
-.assiette figcaption b{font:600 1.3rem Fraunces,serif;color:var(--foret)}
+.arts{display:grid;grid-template-columns:7fr 5fr;gap:clamp(3rem,7vw,7rem);align-items:center}
+.arts ul{list-style:none;margin-top:3rem;columns:2;column-gap:3rem}
+.arts li{break-inside:avoid;padding:1rem 0;border-top:1px solid var(--filet);font:400 1.4rem Cormorant,serif;color:var(--foret)}
+.arts .photo{max-width:300px;justify-self:center}
+.arts .photo img{width:100%;aspect-ratio:5/6;object-fit:cover;border-radius:999px 999px 0 0}
+.arts .photo figcaption{margin-top:.9rem;font-size:.88rem;color:var(--mousse)}
+.lien{display:inline-block;margin-top:2.6rem;text-decoration:none;border-bottom:1px solid var(--laiton);padding-bottom:.2rem;letter-spacing:.04em}
+.lien:hover{color:var(--laiton)}
 
-.occasions{background:var(--menthe);position:relative}
-.occasions .intro{margin-inline:auto;text-align:center}
-.ronds{display:grid;grid-template-columns:repeat(6,1fr);gap:1.6rem;list-style:none}
-.ronds li{text-align:center}
-.medaillon{aspect-ratio:1;padding:9px;border-radius:50%;background:radial-gradient(circle,var(--or) 1.6px,transparent 2px) 0 0/11px 11px}
-.medaillon img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:5px solid #fff;transition:transform .4s}
-.ronds li:hover img{transform:scale(1.05)}
-.ronds h3{font-size:1.2rem;color:var(--foret);margin-top:1rem}
-.ronds p{font-size:.88rem;color:var(--gris);margin-top:.2rem}
-.aussi{text-align:center;margin-top:3rem;font:italic 400 1.25rem Fraunces,serif;color:var(--feuille)}
+.reservation{border-top:1px solid var(--filet)}
+.resa-grille{display:grid;grid-template-columns:5fr 7fr;gap:clamp(3rem,7vw,7rem)}
+.coord{margin-top:3rem}
+.coord a,.coord div{display:block;text-decoration:none;padding:1.1rem 0;border-top:1px solid var(--filet)}
+.coord small{display:block;font-size:.85rem;color:var(--mousse);letter-spacing:.03em}
+.coord b{font:500 1.6rem Cormorant,serif;color:var(--foret);word-break:break-word}
+.coord a:hover b{color:var(--laiton)}
 
-.location-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:5rem;align-items:center}
-.affiche{position:relative}
-.affiche img{border-radius:20px;box-shadow:0 30px 70px rgba(15,59,38,.3);transform:rotate(-2.5deg)}
-.affiche::after{content:"";position:absolute;width:90px;height:28px;background:rgba(241,220,155,.85);top:-12px;left:42%;transform:rotate(3deg);border-radius:3px}
-.location-grid .signature{font-size:1.9rem;display:block;margin-bottom:.4rem}
-.location-grid h2{color:var(--foret)}
-.location-grid .chapo{color:var(--gris);font-size:1.12rem;margin-top:1rem;max-width:34rem}
-.inventaire{columns:2;column-gap:2.5rem;list-style:none;margin:2rem 0 2.4rem}
-.inventaire li{break-inside:avoid;padding:.75rem 0 .75rem 2.1rem;border-bottom:1px solid #e3e6dc;position:relative;font-weight:500}
-.inventaire li::before{content:"";position:absolute;left:0;top:1rem;width:18px;height:18px;border-radius:50%;border:2px dotted var(--or);background:radial-gradient(circle,var(--feuille) 4px,transparent 5px)}
-
-.nadeige{background:var(--foret);color:#fff;padding:5rem 0 6rem}
-.nadeige-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:5rem;align-items:center}
-.nadeige .ovale{border-radius:50%/42%;overflow:hidden;aspect-ratio:3/4;border:6px solid var(--or);max-width:380px}
-.nadeige .ovale img{width:100%;height:100%;object-fit:cover;object-position:50% 10%}
-.nadeige blockquote{font:italic 400 clamp(1.9rem,3.6vw,3rem)/1.15 Fraunces,serif;color:var(--or-pale);margin-bottom:2rem;text-indent:-.4em}
-.nadeige p{color:#d4e6da;max-width:36rem;margin-bottom:1rem}
-.qui{margin-top:2rem}
-.qui .signature{font-size:2.3rem}
-.qui small{display:block;color:#b9d3c3;font-size:.9rem}
-
-.etapes{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;list-style:none;counter-reset:e;margin-bottom:4rem}
-.etapes li{counter-increment:e;position:relative;padding-top:4.2rem}
-.etapes li::before{content:counter(e);position:absolute;top:0;left:0;width:3.2rem;height:3.2rem;border-radius:50%;display:grid;place-items:center;font:900 1.5rem Fraunces,serif;color:var(--foret);background:var(--or-pale);outline:2px dotted var(--or);outline-offset:4px}
-.etapes h3{font-size:1.4rem;color:var(--foret);margin-bottom:.3rem}
-.etapes p{color:var(--gris)}
-.soum-grid{display:grid;grid-template-columns:.75fr 1.25fr;gap:3.5rem;align-items:start}
-.joindre{list-style:none}
-.joindre li{border-bottom:1px solid #e3e6dc}
-.joindre a,.joindre div{display:block;padding:1.2rem 0;text-decoration:none}
-.joindre small{display:block;color:var(--gris);font-size:.88rem}
-.joindre b{font:600 1.45rem Fraunces,serif;color:var(--foret);word-break:break-word}
-.joindre a:hover b{color:var(--feuille);text-decoration:underline;text-decoration-color:var(--or);text-underline-offset:5px}
-
-form{background:#fff;border-radius:28px;padding:2.6rem;box-shadow:0 24px 60px rgba(15,59,38,.12);border-top:8px solid var(--or)}
-form h3{font-size:2rem;color:var(--foret);margin-bottom:.4rem}
-form > p{color:var(--gris);margin-bottom:1.8rem}
-.champs{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem 1.2rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem 2rem}
 .plein{grid-column:1/-1}
-label{display:block;font-weight:700;font-size:.9rem;color:var(--foret);margin-bottom:.35rem}
-input,select,textarea{width:100%;padding:.85rem 1rem;border:1.5px solid #d9dfd3;border-radius:14px;font:inherit;font-size:1rem;background:var(--lin);color:var(--encre)}
-input:focus,select:focus,textarea:focus{outline:none;border-color:var(--feuille);background:#fff;box-shadow:0 0 0 4px rgba(31,107,69,.12)}
+label,legend{display:block;font-size:.85rem;letter-spacing:.04em;color:var(--mousse);margin-bottom:.2rem}
+input,select,textarea{width:100%;background:transparent;border:0;border-bottom:1px solid #b9bcae;padding:.55rem 0;font:400 1.35rem Cormorant,serif;color:var(--encre);border-radius:0;appearance:none;-webkit-appearance:none}
+select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%2313271c'/%3E%3C/svg%3E") right .2rem center no-repeat}
+textarea{resize:vertical;min-height:6rem}
+input:focus,select:focus,textarea:focus{outline:none;border-bottom-color:var(--laiton)}
+::placeholder{color:#9aa294;font-style:italic}
 fieldset{border:0;min-width:0}
-legend{font-weight:700;font-size:.9rem;color:var(--foret);margin-bottom:.5rem}
-.pastilles{display:flex;flex-wrap:wrap;gap:.55rem}
-.pastilles label{margin:0;font-weight:500;color:var(--encre);font-size:.95rem;cursor:pointer}
-.pastilles input{position:absolute;opacity:0;width:1px;height:1px}
-.pastilles span{display:inline-block;padding:.55rem 1.05rem;border:1.5px solid #d9dfd3;border-radius:999px;transition:all .2s}
-.pastilles input:checked + span{background:var(--foret);border-color:var(--foret);color:#fff}
-.pastilles input:focus-visible + span{outline:3px solid var(--or);outline-offset:2px}
-.envoi{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem}
-.envoi .btn{flex:1 1 220px;justify-content:center}
-.btn-wa{background:#1fae55;color:#fff}.btn-wa:hover{background:#178f45}
-.note{font-size:.88rem;color:var(--gris);margin-top:1rem}
+.choix{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem}
+.choix label{margin:0;cursor:pointer;font-size:.95rem;letter-spacing:.02em;color:var(--encre)}
+.choix input{position:absolute;opacity:0;width:1px;height:1px}
+.choix span{display:inline-block;border:1px solid #b9bcae;padding:.5rem 1rem;border-radius:2px;transition:all .25s}
+.choix input:checked+span{background:var(--foret);border-color:var(--foret);color:var(--papier)}
+.choix input:focus-visible+span{outline:1px solid var(--laiton);outline-offset:3px}
+.boutons{display:flex;gap:1rem;flex-wrap:wrap}
+.btn{flex:1 1 220px;display:inline-flex;justify-content:center;align-items:center;gap:.6rem;padding:1.05rem 1.4rem;font:500 .98rem Jost,sans-serif;letter-spacing:.05em;border-radius:2px;cursor:pointer;border:1px solid var(--foret);transition:background .3s,color .3s}
+.btn-plein{background:var(--foret);color:var(--papier)}
+.btn-plein:hover{background:var(--encre)}
+.btn-vide{background:transparent;color:var(--foret)}
+.btn-vide:hover{background:var(--foret);color:var(--papier)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+.mention{font-size:.88rem;color:var(--mousse)}
+.mention a{color:var(--foret)}
 
-footer{background:var(--foret);color:#cfe2d6;padding:2rem 0 2.5rem}
-.pied{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:2rem;align-items:start}
-.pied .grand{font:900 clamp(3rem,7vw,5.2rem)/.9 Fraunces,serif;color:#fff;letter-spacing:-.04em}
-.pied .signature{font-size:1.8rem;display:block;margin-top:.6rem}
-.pied h4{font:600 1.1rem Fraunces,serif;color:var(--or-pale);margin-bottom:.6rem}
-.pied p,.pied a{font-size:.98rem;line-height:1.9;text-decoration:none}
-.pied a:hover{color:#fff;text-decoration:underline}
-.droits{margin-top:3rem;padding-top:1.4rem;border-top:1px dashed rgba(241,220,155,.3);font-size:.85rem;color:#9fbcab}
-
-.wa-flottant{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;width:62px;height:62px;border-radius:50%;background:#1fae55;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3);transition:transform .2s}
-.wa-flottant:hover{transform:scale(1.08)}
-.wa-flottant svg{width:32px;fill:#fff}
+footer{background:var(--encre);color:#b9c4ba;padding:5rem 0 2.2rem;overflow:hidden}
+.pied-mot{font:300 clamp(4.5rem,17vw,16rem)/.8 Cormorant,serif;color:#e9ece3;letter-spacing:-.02em;text-align:center}
+.pied-grille{display:flex;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;margin-top:4rem;padding-top:1.6rem;border-top:1px solid #2c4235;font-size:.92rem}
+.pied-grille a{text-decoration:none}
+.pied-grille a:hover{color:#fff}
 
 @media (max-width:980px){
-  .hero{padding-top:7rem}
-  .hero-grid,.carte-menu,.location-grid,.nadeige-grid,.soum-grid{grid-template-columns:1fr}
-  .portrait{margin-top:2.5rem}
-  .sceau{left:-1.5rem;width:120px;height:120px}.sceau img{inset:27px;width:66px;height:66px}
-  .assiette{position:static;max-width:520px}
-  .ronds{grid-template-columns:repeat(3,1fr)}
-  .location-grid{gap:3.5rem}.affiche{max-width:480px}
-  .nadeige-grid{gap:3rem}.nadeige .ovale{max-width:300px}
-  .etapes{grid-template-columns:1fr;gap:1.4rem}
-  .etapes li{padding:0 0 0 4.6rem;min-height:3.4rem}
-  .pied{grid-template-columns:1fr 1fr}.pied > div:first-child{grid-column:1/-1}
-  nav ul{display:none;position:absolute;top:100%;left:0;right:0;background:var(--foret);border:1px solid rgba(241,220,155,.3);border-radius:20px;flex-direction:column;padding:1.6rem;gap:1.2rem;box-shadow:0 20px 50px rgba(0,0,0,.4)}
-  nav ul.ouvert{display:flex}
-  .burger{display:block}
+  .barre{grid-template-columns:1fr auto 1fr}
+  .barre nav{display:none}
+  .barre nav.ouvert{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--papier);border:1px solid var(--filet);padding:1.8rem;gap:1.3rem;z-index:30;font-size:1.1rem}
+  .menu-btn{display:block;justify-self:start}
+  .droite .tel{display:none}
+  .galerie{grid-template-columns:repeat(3,1fr);gap:2rem 1.2rem}
+  .galerie figure:nth-child(even){margin-top:2.5rem}
+  .cheffe-grille,.arts,.resa-grille{grid-template-columns:1fr}
+  .cheffe .portrait{max-width:340px;justify-self:start}
+  .arts .photo{max-width:260px;order:-1;justify-self:start}
 }
-@media (max-width:620px){
+@media (max-width:600px){
   body{font-size:1rem}
-  section{padding:4.5rem 0}
-  .hero h1{font-size:clamp(4rem,22vw,6rem)}
-  .legende{right:.3rem;top:1.2rem}
-  .nadeige blockquote{text-indent:0}
-  .ligne{flex-wrap:wrap}.ligne h3{white-space:normal}.ligne .points{display:none}.ligne em{width:100%;white-space:normal}
-  .ronds{grid-template-columns:repeat(2,1fr)}
-  .inventaire{columns:1}
-  form{padding:1.6rem}
-  .champs{grid-template-columns:1fr}
-  .pied{grid-template-columns:1fr}
+  .reserver{padding:.5rem .7rem;font-size:.8rem;letter-spacing:.02em}
+  .sigle img{width:38px;height:38px}
+  .sigle span{font-size:1.05rem;letter-spacing:.18em;margin-right:-.18em}
+  .reserver .long{display:none}
+  .panorama{aspect-ratio:1.6/1}
+  .sous-panorama{flex-direction:column;gap:.2rem}
+  .arts ul{columns:1}
+  form{grid-template-columns:1fr}
+  .galerie{grid-template-columns:1fr 1fr}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-  .charge > *{opacity:1;transform:none}
+  .mot span,.panorama{opacity:1;transform:none}
 }
 </style>
 </head>
 <body>
 
-<header>
-  <div class="wrap nav">
-    <a href="#haut" class="marque">
-      <img src="img/logo.jpg" alt="">
-      <span>Nicknak<small>Traiteur</small></span>
-    </a>
-    <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
-    <nav aria-label="Navigation principale">
-      <ul>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#occasions">Occasions</a></li>
-        <li><a href="#location">Location</a></li>
-        <li><a href="#nadeige">Nadeige</a></li>
-        <li><a href="#soumission" class="btn btn-or">Demander un prix</a></li>
-      </ul>
+<header class="cadre">
+  <div class="barre">
+    <nav id="nav" aria-label="Navigation principale">
+      <a href="#carte">La carte</a>
+      <a href="#occasions">Occasions</a>
+      <a href="#cheffe">La cheffe</a>
+      <a href="#arts">Arts de la table</a>
     </nav>
+    <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+    <a href="#haut" class="sigle" aria-label="Nicknak Traiteur, accueil"><img src="img/logo.jpg" alt=""><span>NICKNAK</span></a>
+    <div class="droite">
+      <a class="tel" href="tel:+15145665512">514-566-5512</a>
+      <a class="reserver" href="#reserver">Réserver<span class="long"> une date</span></a>
+    </div>
   </div>
 </header>
 
 <main id="haut">
-<section class="hero">
-  <div class="wrap hero-grid">
-    <div class="charge">
-      <p class="lieu">Saveur authentique d'Haïti, partout à Montréal et environs</p>
-      <h1>Nicknak<span class="t">Traiteur</span></h1>
-      <span class="signature">La différence !</span>
-      <p class="texte">Buffets, réceptions et location de matériel pour vos petites et grandes occasions. Nous avons de tout pour rehausser l'éclat de vos événements.</p>
-      <div class="ctas">
-        <a href="#soumission" class="btn btn-or">Demander un prix pour mon événement</a>
-        <a href="tel:+15145665512" class="btn btn-trait"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1L6.6 10.8z"/></svg>514-566-5512</a>
+  <div class="ouverture cadre">
+    <p class="dessus">Traiteur, saveur authentique d'Haïti</p>
+    <h1 class="mot" aria-label="Nicknak"><span>N</span><span>i</span><span>c</span><span>k</span><span>n</span><span>a</span><span>k</span></h1>
+    <figure>
+      <div class="panorama"><img src="img/plats.jpg" alt="Buffet Nicknak : poulet et viandes en sauce, riz aux pois, salade fraîche, dans des plats chauffants"></div>
+      <figcaption class="sous-panorama"><span>Montréal et environs</span><span>Buffets, réceptions, arts de la table</span></figcaption>
+    </figure>
+  </div>
+
+  <section class="manifeste">
+    <div class="etroit">
+      <svg class="ornement" viewBox="0 0 64 16" aria-hidden="true"><path d="M0 8h24M40 8h24" stroke="currentColor" stroke-width="1"/><circle cx="32" cy="8" r="4" fill="none" stroke="currentColor"/><circle cx="32" cy="8" r="1.2" fill="currentColor"/></svg>
+      <p>Une cuisine haïtienne généreuse, servie avec soin, <em>pour les petites et les grandes occasions.</em> Le repas, la vaisselle, les nappes : nous avons de tout pour rehausser l'éclat de vos événements.</p>
+    </div>
+  </section>
+
+  <section id="carte" style="padding-top:0">
+    <div class="cadre" style="max-width:940px">
+      <div class="carte">
+        <h2 class="titre">La <i>carte</i></h2>
+        <p class="chapo">Chaque événement se prépare sur mesure, selon vos invités et vos envies.</p>
+        <div class="plat"><h3>Buffets</h3><span class="note">pour tous vos invités</span><p>Riz, viandes en sauce, salades et accompagnements, servis bien chauds dans des plats chauffants.</p></div>
+        <div class="plat"><h3>Réceptions</h3><span class="note">à la maison ou en salle</span><p>Un service soigné pour recevoir votre famille, vos amis ou vos collègues.</p></div>
+        <div class="plat"><h3>Événements spéciaux</h3><span class="note">le jour J</span><p>Mariages, baptêmes, anniversaires et graduations : le repas est prêt, vous profitez du moment.</p></div>
+        <div class="plat"><h3>Repas pour groupes</h3><span class="note">église, bureau, association</span><p>De quoi nourrir tout le monde, petits et grands groupes.</p></div>
+        <div class="plat"><h3>Funérailles</h3><span class="note">avec respect</span><p>Un repas réconfortant pour accueillir vos proches dans un moment difficile.</p></div>
+        <p class="bas-carte">Service courtois, rapide et sans pareil.</p>
       </div>
     </div>
-    <div class="portrait">
-      <div class="arche"><img src="img/nadeige.jpg" alt="Nadeige Guerrier, cuisinière et fondatrice de Nicknak Traiteur"></div>
-      <div class="legende">Petit mais grand ♡<small>Nadeige, votre traiteur</small></div>
-      <div class="sceau" aria-hidden="true">
-        <svg class="anneau" viewBox="0 0 150 150">
-          <circle cx="75" cy="75" r="75" fill="#d4a937"/>
-          <circle cx="75" cy="75" r="68" fill="none" stroke="#0f3b26" stroke-width="1" stroke-dasharray="2 4"/>
-          <defs><path id="cercle" d="M75,75 m-55,0 a55,55 0 1,1 110,0 a55,55 0 1,1 -110,0"/></defs>
-          <text><textPath href="#cercle">SAVEUR AUTHENTIQUE D'HAÏTI ✦ NICKNAK ✦ </textPath></text>
-        </svg>
-        <img src="img/logo.jpg" alt="">
+  </section>
+
+  <section id="occasions" style="padding-top:0">
+    <div class="cadre">
+      <div class="galerie-tete">
+        <h2 class="titre">Petites et<br><i>grandes fêtes</i></h2>
+        <p class="chapo" style="margin:0">On s'adapte à votre nombre d'invités, à votre salle et à votre style. Aussi pour les graduations, les fêtes d'église et les réunions de famille.</p>
+      </div>
+      <div class="galerie">
+        <figure><img src="img/mariages.jpg" alt="Table de mariage avec bouquet de fleurs blanches"><figcaption><b>Mariages</b><span>repas et décor</span></figcaption></figure>
+        <figure><img src="img/buffets.jpg" alt="Buffet coloré dans des plats chauffants"><figcaption><b>Buffets</b><span>chauds et généreux</span></figcaption></figure>
+        <figure><img src="img/baptemes.jpg" alt="Décor de baptême avec ourson et ballons dorés"><figcaption><b>Baptêmes</b><span>en famille</span></figcaption></figure>
+        <figure><img src="img/corporatifs.jpg" alt="Grande salle de réception dressée"><figcaption><b>Corporatifs</b><span>pour vos équipes</span></figcaption></figure>
+        <figure><img src="img/anniversaires.jpg" alt="Gâteau d'anniversaire à étages et ballons"><figcaption><b>Anniversaires</b><span>petits et grands</span></figcaption></figure>
+        <figure><img src="img/location.jpg" alt="Chaises habillées de housses blanches et de nœuds verts"><figcaption><b>Réceptions</b><span>salle habillée</span></figcaption></figure>
       </div>
     </div>
-  </div>
-  <div class="wrap atouts">
-    <span><b>Service courtois</b>, rapide et sans pareil</span>
-    <span><b>Traiteur et matériel</b> au même numéro</span>
-    <span><b>Mariages, baptêmes, fêtes</b> et funérailles</span>
-  </div>
-</section>
-<div class="feston bas" aria-hidden="true"></div>
+  </section>
 
-<section id="services">
-  <div class="wrap">
-    <div class="intro">
-      <span class="signature">Au menu</span>
-      <h2>Ce qu'on prépare pour vous</h2>
-      <p>Des plats généreux, bien assaisonnés, servis chauds. Vous recevez vos invités, on s'occupe de la table.</p>
+  <section id="cheffe" class="cheffe">
+    <div class="cadre cheffe-grille">
+      <figure class="portrait"><img src="img/nadeige.jpg" alt="Nadeige Guerrier en tenue de cuisine Nicknak Traiteur"><figcaption>Nadeige Guerrier, fondatrice</figcaption></figure>
+      <div>
+        <h2 class="titre">La <i>cheffe</i></h2>
+        <blockquote>« Nous avons de tout pour rehausser l'éclat de vos événements. »</blockquote>
+        <p>Derrière Nicknak, il y a Nadeige Guerrier, cuisinière, traiteur et gestionnaire de cuisine d'établissement. Elle met son expérience au service de vos fêtes, avec les saveurs d'Haïti qu'elle aime partager.</p>
+        <p>Petit anniversaire ou grand mariage, chaque événement reçoit la même attention. Petit mais grand.</p>
+        <p class="nom">Nadeige Guerrier<small>Cuisinière, traiteur</small></p>
+      </div>
     </div>
-    <div class="carte-menu">
-      <ul class="plats-ligne">
-        <li><div class="ligne"><h3>Buffets</h3><span class="points"></span><em>pour tous vos invités</em></div>
-          <p>Riz, viandes, salades et accompagnements, présentés dans des plats chauffants pour garder tout bien chaud.</p></li>
-        <li><div class="ligne"><h3>Événements spéciaux</h3><span class="points"></span><em>le jour J</em></div>
-          <p>Mariage, baptême, anniversaire ou graduation : le repas est prêt, vous profitez du moment.</p></li>
-        <li><div class="ligne"><h3>Réceptions</h3><span class="points"></span><em>à la maison ou en salle</em></div>
-          <p>Un service soigné pour recevoir famille, amis ou collègues.</p></li>
-        <li><div class="ligne"><h3>Repas pour groupes</h3><span class="points"></span><em>église, bureau, association</em></div>
-          <p>De quoi nourrir tout le monde, petits et grands groupes.</p></li>
-        <li><div class="ligne"><h3>Funérailles</h3><span class="points"></span><em>avec respect</em></div>
-          <p>Un repas réconfortant pour accueillir vos proches dans un moment difficile.</p></li>
-        <li><div class="ligne"><h3>Location d'accessoires</h3><span class="points"></span><em>voir plus bas</em></div>
-          <p>Nappes, housses, vaisselle, photobooth : tout pour habiller votre salle.</p></li>
-      </ul>
-      <figure class="assiette">
-        <div class="photo"><img src="img/plats.jpg" alt="Buffet haïtien : riz aux pois, viandes en sauce et salade fraîche dans des plats chauffants"></div>
-        <figcaption><b>Diri ak pwa, viandes et salade</b><a href="#soumission" class="btn btn-vert">Planifier mon buffet</a></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="occasions" class="occasions">
-  <div class="wrap">
-    <div class="intro">
-      <span class="signature">Pour toutes les occasions</span>
-      <h2>Petites et grandes fêtes</h2>
-      <p>On s'adapte à votre nombre d'invités, à votre salle et à votre style.</p>
+  <section id="arts">
+    <div class="cadre arts">
+      <div>
+        <h2 class="titre">Les arts<br><i>de la table</i></h2>
+        <p class="chapo">Vente et location de matériel pour toutes vos occasions. Le repas et la salle se réservent au même endroit.</p>
+        <ul>
+          <li>Nappes</li>
+          <li>Housses et rubans de chaises</li>
+          <li>Chemins et centres de table</li>
+          <li>Assiettes et couverts</li>
+          <li>Coupes et flûtes de champagne</li>
+          <li>Plats chauffants</li>
+          <li>Photobooth</li>
+          <li>Et bien plus encore</li>
+        </ul>
+        <a class="lien" href="#reserver">Réserver du matériel</a>
+      </div>
+      <figure class="photo"><img src="img/location.jpg" alt="Salle dressée avec chaises habillées de blanc et de vert"><figcaption>Housses blanches, rubans verts</figcaption></figure>
     </div>
-    <ul class="ronds">
-      <li><div class="medaillon"><img src="img/mariages.jpg" alt="Table de mariage avec centre de table floral"></div><h3>Mariages</h3><p>Repas et décor de salle</p></li>
-      <li><div class="medaillon"><img src="img/baptemes.jpg" alt="Décor de baptême avec ballons dorés"></div><h3>Baptêmes</h3><p>Pour célébrer en famille</p></li>
-      <li><div class="medaillon"><img src="img/anniversaires.jpg" alt="Gâteau d'anniversaire et ballons bleus"></div><h3>Anniversaires</h3><p>Petits et grands</p></li>
-      <li><div class="medaillon"><img src="img/buffets.jpg" alt="Buffet dans des plats chauffants"></div><h3>Buffets</h3><p>Chauds et généreux</p></li>
-      <li><div class="medaillon"><img src="img/location.jpg" alt="Chaises habillées de housses blanches et rubans verts"></div><h3>Réceptions</h3><p>Salle habillée de A à Z</p></li>
-      <li><div class="medaillon"><img src="img/corporatifs.jpg" alt="Salle de réception élégante"></div><h3>Corporatifs</h3><p>Pour vos équipes</p></li>
-    </ul>
-    <p class="aussi">Et aussi les graduations, funérailles, fêtes d'église et réunions de famille.</p>
-  </div>
-</section>
+  </section>
 
-<section id="location">
-  <div class="wrap location-grid">
-    <figure class="affiche"><img src="img/affiche.jpg" alt="Affiche de Nicknak Traiteur présentant les buffets, réceptions et la location d'accessoires"></figure>
-    <div>
-      <span class="signature">Vente et location de matériel</span>
-      <h2>Tout pour habiller votre salle</h2>
-      <p class="chapo">Inutile de courir chez cinq fournisseurs. Le repas et le matériel se réservent au même endroit.</p>
-      <ul class="inventaire">
-        <li>Photobooth</li>
-        <li>Nappes</li>
-        <li>Housses et rubans de chaises</li>
-        <li>Chemins et centres de table</li>
-        <li>Assiettes et couverts</li>
-        <li>Coupes et flûtes de champagne</li>
-        <li>Plats chauffants</li>
-        <li>Et bien plus encore</li>
-      </ul>
-      <a href="#soumission" class="btn btn-vert">Réserver du matériel</a>
-    </div>
-  </div>
-</section>
-
-<div class="feston" aria-hidden="true"></div>
-<section id="nadeige" class="nadeige">
-  <div class="wrap nadeige-grid">
-    <div class="ovale"><img src="img/nadeige.jpg" alt="Nadeige Guerrier en tablier Nicknak Traiteur"></div>
-    <div>
-      <blockquote>« Nous avons de tout pour rehausser l'éclat de vos événements. »</blockquote>
-      <p>Derrière Nicknak, il y a Nadeige Guerrier, cuisinière, traiteur et gestionnaire de cuisine d'établissement. Elle met son expérience au service de vos fêtes, avec les saveurs d'Haïti qu'elle aime partager.</p>
-      <p>Qu'il s'agisse d'un petit anniversaire ou d'un grand mariage, chaque événement reçoit la même attention.</p>
-      <div class="qui"><span class="signature">Nadeige Guerrier</span><small>Fondatrice de Nicknak Traiteur</small></div>
-    </div>
-  </div>
-</section>
-<div class="feston bas" aria-hidden="true"></div>
-
-<section id="soumission">
-  <div class="wrap">
-    <div class="intro">
-      <span class="signature">Parlons de votre événement</span>
-      <h2>Obtenir un prix, c'est simple</h2>
-    </div>
-    <ol class="etapes">
-      <li><h3>Décrivez votre événement</h3><p>Date, nombre d'invités et ce dont vous avez besoin, en deux minutes.</p></li>
-      <li><h3>Recevez votre prix</h3><p>Nadeige vous répond pour préciser le menu et le matériel.</p></li>
-      <li><h3>Profitez de la fête</h3><p>Le jour J, le repas est prêt et votre salle a fière allure.</p></li>
-    </ol>
-    <div class="soum-grid">
-      <ul class="joindre">
-        <li><a href="tel:+15145665512"><small>Un seul numéro</small><b>514-566-5512</b></a></li>
-        <li><a href="https://wa.me/15145665512" target="_blank" rel="noopener"><small>WhatsApp</small><b>Écrire un message</b></a></li>
-        <li><a href="mailto:nicknaktraiteur@yahoo.com"><small>Courriel</small><b>nicknaktraiteur@yahoo.com</b></a></li>
-        <li><div><small>Secteur desservi</small><b>Montréal et environs</b></div></li>
-      </ul>
+  <section id="reserver" class="reservation">
+    <div class="cadre resa-grille">
+      <div>
+        <h2 class="titre">Réserver<br><i>votre date</i></h2>
+        <p class="chapo">Décrivez votre événement. Nadeige vous répond avec un prix et les détails du menu.</p>
+        <div class="coord">
+          <a href="tel:+15145665512"><small>Téléphone</small><b>514-566-5512</b></a>
+          <a href="https://wa.me/15145665512" target="_blank" rel="noopener"><small>WhatsApp</small><b>Écrire un message</b></a>
+          <a href="mailto:nicknaktraiteur@yahoo.com"><small>Courriel</small><b>nicknaktraiteur@yahoo.com</b></a>
+          <div><small>Secteur</small><b>Montréal et environs</b></div>
+        </div>
+      </div>
 
       <form id="form" novalidate>
-        <h3>Votre événement</h3>
-        <p>Les champs marqués * sont obligatoires.</p>
-        <div class="champs">
-          <div><label for="nom">Nom *</label><input id="nom" required autocomplete="name"></div>
-          <div><label for="tel">Téléphone *</label><input id="tel" type="tel" required autocomplete="tel"></div>
-          <div><label for="type">Type d'événement *</label>
-            <select id="type" required>
-              <option value="">Choisir</option>
-              <option>Mariage</option><option>Baptême</option><option>Anniversaire</option><option>Graduation</option>
-              <option>Funérailles</option><option>Événement corporatif</option><option>Fête d'église</option><option>Autre</option>
-            </select></div>
-          <div><label for="date">Date</label><input id="date" type="date"></div>
-          <div><label for="invites">Nombre d'invités</label><input id="invites" type="number" min="1" inputmode="numeric" placeholder="ex. 80"></div>
-          <div><label for="lieu">Ville ou salle</label><input id="lieu" placeholder="ex. Montréal-Nord"></div>
-          <fieldset class="plein"><legend>Ce dont vous avez besoin</legend>
-            <div class="pastilles">
-              <label><input type="checkbox" value="Service traiteur / buffet"><span>Traiteur / buffet</span></label>
-              <label><input type="checkbox" value="Location de matériel"><span>Location de matériel</span></label>
-              <label><input type="checkbox" value="Photobooth"><span>Photobooth</span></label>
-              <label><input type="checkbox" value="Décoration de salle"><span>Décoration</span></label>
-            </div></fieldset>
-          <div class="plein"><label for="msg">Détails</label><textarea id="msg" rows="4" placeholder="Menu souhaité, matériel, questions..."></textarea></div>
+        <div><label for="nom">Votre nom *</label><input id="nom" required autocomplete="name"></div>
+        <div><label for="tel">Téléphone *</label><input id="tel" type="tel" required autocomplete="tel"></div>
+        <div><label for="type">Événement *</label>
+          <select id="type" required>
+            <option value="">Choisir</option>
+            <option>Mariage</option><option>Baptême</option><option>Anniversaire</option><option>Graduation</option>
+            <option>Funérailles</option><option>Événement corporatif</option><option>Fête d'église</option><option>Autre</option>
+          </select></div>
+        <div><label for="date">Date</label><input id="date" type="date"></div>
+        <div><label for="invites">Nombre d'invités</label><input id="invites" type="number" min="1" inputmode="numeric" placeholder="80"></div>
+        <div><label for="lieu">Ville ou salle</label><input id="lieu" placeholder="Montréal-Nord"></div>
+        <fieldset class="plein"><legend>Vos besoins</legend>
+          <div class="choix">
+            <label><input type="checkbox" value="Service traiteur / buffet"><span>Traiteur, buffet</span></label>
+            <label><input type="checkbox" value="Location de matériel"><span>Location de matériel</span></label>
+            <label><input type="checkbox" value="Photobooth"><span>Photobooth</span></label>
+            <label><input type="checkbox" value="Décoration de salle"><span>Décoration</span></label>
+          </div></fieldset>
+        <div class="plein"><label for="msg">Détails</label><textarea id="msg" rows="3" placeholder="Menu souhaité, matériel, questions"></textarea></div>
+        <div class="plein boutons">
+          <button type="button" class="btn btn-plein" data-via="wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg>Envoyer par WhatsApp</button>
+          <button type="button" class="btn btn-vide" data-via="mail">Envoyer par courriel</button>
         </div>
-        <div class="envoi">
-          <button type="button" class="btn btn-wa" data-via="wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg>Envoyer par WhatsApp</button>
-          <button type="button" class="btn btn-or" data-via="mail">Envoyer par courriel</button>
-        </div>
-        <p class="note">Votre demande s'ouvre dans WhatsApp ou dans votre courriel, déjà rédigée. Il ne reste qu'à l'envoyer. Le site n'enregistre rien : voir notre <a href="confidentialite.html">politique de confidentialité</a>.</p>
+        <p class="plein mention">Votre demande s'ouvre dans WhatsApp ou dans votre courriel, déjà rédigée. Le site n'enregistre rien : voir la <a href="confidentialite.html">politique de confidentialité</a>.</p>
       </form>
     </div>
-  </div>
-</section>
+  </section>
 </main>
 
-<div class="feston" aria-hidden="true"></div>
 <footer>
-  <div class="wrap">
-    <div class="pied">
-      <div><div class="grand">Nicknak</div><span class="signature">la différence !</span></div>
-      <div><h4>Nous joindre</h4><p><a href="tel:+15145665512">514-566-5512</a><br><a href="mailto:nicknaktraiteur@yahoo.com">nicknaktraiteur@yahoo.com</a><br><a href="https://wa.me/15145665512" target="_blank" rel="noopener">WhatsApp</a></p></div>
-      <div><h4>Nos services</h4><p>Service traiteur haïtien<br>Location de matériel<br>Montréal et environs</p></div>
+  <div class="cadre">
+    <p class="pied-mot" aria-hidden="true">Nicknak</p>
+    <div class="pied-grille">
+      <span>Nicknak Traiteur, la différence</span>
+      <a href="tel:+15145665512">514-566-5512</a>
+      <a href="mailto:nicknaktraiteur@yahoo.com">nicknaktraiteur@yahoo.com</a>
+      <a href="confidentialite.html">Confidentialité</a>
+      <span>© <span id="an"></span></span>
     </div>
-    <p class="droits">© <span id="an"></span> Nicknak Traiteur. Merci de votre confiance ♡ · <a href="confidentialite.html">Confidentialité</a></p>
   </div>
 </footer>
-
-<a class="wa-flottant" href="https://wa.me/15145665512" target="_blank" rel="noopener" aria-label="Écrire à Nicknak Traiteur sur WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg></a>
 
 <script>
 document.getElementById('an').textContent = new Date().getFullYear();
 
-const burger = document.querySelector('.burger'), menu = document.querySelector('nav ul');
-burger.addEventListener('click', () => { const o = menu.classList.toggle('ouvert'); burger.setAttribute('aria-expanded', o); });
-menu.addEventListener('click', e => { if (e.target.closest('a')) { menu.classList.remove('ouvert'); burger.setAttribute('aria-expanded', false); } });
+const btn = document.querySelector('.menu-btn'), nav = document.getElementById('nav');
+btn.addEventListener('click', () => { const o = nav.classList.toggle('ouvert'); btn.setAttribute('aria-expanded', o); btn.textContent = o ? 'Fermer' : 'Menu'; });
+nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('ouvert'); btn.setAttribute('aria-expanded', false); btn.textContent = 'Menu'; } });
 
 const f = document.getElementById('form');
 f.querySelectorAll('[data-via]').forEach(b => b.addEventListener('click', () => {
   if (!f.reportValidity()) return;
   const v = id => document.getElementById(id).value.trim();
-  const besoins = [...f.querySelectorAll('.pastilles input:checked')].map(c => c.value).join(', ');
+  const besoins = [...f.querySelectorAll('.choix input:checked')].map(c => c.value).join(', ');
   let d = v('date');
   if (d) d = new Date(d + 'T12:00').toLocaleDateString('fr-CA', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const texte = [
-    'Bonjour Nicknak Traiteur, je voudrais un prix pour mon événement.', '',
+    'Bonjour Nicknak Traiteur, je voudrais réserver une date pour mon événement.', '',
     'Nom : ' + v('nom'), 'Téléphone : ' + v('tel'), 'Événement : ' + v('type'),
     d && 'Date : ' + d,
     v('invites') && "Nombre d'invités : " + v('invites'),
@@ -460,7 +359,7 @@ f.querySelectorAll('[data-via]').forEach(b => b.addEventListener('click', () => 
     v('msg') && '\nDétails : ' + v('msg')
   ].filter((x, i) => i === 1 || x).join('\n');
   if (b.dataset.via === 'wa') window.open('https://wa.me/15145665512?text=' + encodeURIComponent(texte), '_blank');
-  else location.href = 'mailto:nicknaktraiteur@yahoo.com?subject=' + encodeURIComponent('Demande de prix - ' + v('type')) + '&body=' + encodeURIComponent(texte);
+  else location.href = 'mailto:nicknaktraiteur@yahoo.com?subject=' + encodeURIComponent('Réservation - ' + v('type')) + '&body=' + encodeURIComponent(texte);
 }));
 </script>
 </body>
