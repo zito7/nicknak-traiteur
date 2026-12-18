@@ -105,6 +105,7 @@ header nav .btn{padding:.7rem 1.25rem;opacity:1}
 .plat figure.vide{cursor:default;display:grid;place-content:center;text-align:center;background:radial-gradient(circle at 30% 20%,#1a5c3f,var(--nuit));color:var(--or-clair)}
 .plat figure.vide span{font:italic 500 2.2rem Cormorant,serif}
 .plat figure.vide small{color:#a9c5b4;font-size:.85rem}
+.plat .illus{position:absolute;right:.8rem;bottom:.8rem;background:rgba(6,36,24,.72);color:var(--or-clair);font:italic 400 .95rem Cormorant,serif;padding:.15rem .65rem;border-radius:999px;backdrop-filter:blur(4px)}
 .plat .badge{position:absolute;left:1rem;top:1rem;background:var(--hibiscus);color:#fff;font:600 .78rem Jost,sans-serif;letter-spacing:.04em;padding:.35rem .7rem;border-radius:999px}
 .plat .corps{padding:1.3rem 1.4rem 1.5rem;display:flex;flex-direction:column;flex:1}
 .plat h3{font:600 1.75rem/1.05 Cormorant,serif;color:var(--emeraude)}
@@ -202,6 +203,10 @@ fieldset{border:0;min-width:0}
 .wa-flottant{position:fixed;right:1.1rem;bottom:1.1rem;z-index:49;width:58px;height:58px;border-radius:50%;background:#1fae55;display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.3)}
 .wa-flottant svg{width:30px;fill:#fff}
 
+footer .credits{margin-top:1.4rem;font-size:.85rem;color:#8fa898}
+footer .credits summary{cursor:pointer}
+footer .credits p{margin-top:.6rem;max-width:52rem}
+footer .credits a{text-decoration:underline}
 footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidden}
 .pied-mot{font:600 clamp(4.5rem,16vw,15rem)/.85 Cormorant,serif;letter-spacing:-.03em;text-align:center}
 .pied-grille{display:flex;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;margin-top:3.5rem;padding-top:1.5rem;border-top:1px solid #1d3b2c;font-size:.92rem}
@@ -504,6 +509,9 @@ footer{background:var(--nuit);color:#b9cbbf;padding:5rem 0 2.2rem;overflow:hidde
       <a href="confidentialite.html">Confidentialité</a>
       <span>© <span id="an"></span></span>
     </div>
+    <details class="credits"><summary>Crédits photos</summary>
+      <p>Toutes les photos sont celles de Nicknak Traiteur, sauf trois photos d'illustration de Wikimedia Commons, recadrées : poulet barbecue (Thogru, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), saumon (HaJunkiyada, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>) et lasagne végé (Wheeler Cowperthwaite, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>).</p>
+    </details>
   </div>
 </footer>
 
@@ -522,8 +530,8 @@ const MENU = {
     {k:'Viande en sauce', kr:'oignons et poivrons', d:'Viande mijotée longuement dans une sauce créole, garnie d\'oignons et de poivrons colorés.', img:'viande-sauce', badge:'Populaire'},
     {k:'Dinde en sauce', kr:'sauce créole', d:'Morceaux de dinde dorés puis mijotés dans une sauce créole parfumée.', img:'dinde-sauce'},
     {k:'Poulet frit', kr:'doré et croustillant', d:'Morceaux bien assaisonnés, frits jusqu\'à être dorés, servis avec des oignons.', img:'poulet-frit-oignons'},
-    {k:'Poulet barbecue', kr:'glacé et caramélisé', d:'Poulet laqué à la sauce barbecue, tendre et légèrement sucré.', img:null},
-    {k:'Saumon', kr:'en sauce', d:'Saumon assaisonné à l\'haïtienne, servi chaud au buffet.', img:'buffet', pos:'80% 50%'},
+    {k:'Poulet barbecue', kr:'glacé et caramélisé', d:'Poulet laqué à la sauce barbecue, tendre et légèrement sucré.', img:'poulet-bbq', illus:true},
+    {k:'Saumon', kr:'glacé au four', d:'Filets de saumon assaisonnés à l\'haïtienne et dorés au four.', img:'saumon', illus:true},
     {k:'Poisson entier', kr:'mariné à l\'épis', d:'Poissons entiers marinés aux fines herbes et à l\'épis avant la cuisson.', img:'poisson'}
   ],
   riz: [
@@ -534,7 +542,7 @@ const MENU = {
   gratins: [
     {k:'Mac & cheese', kr:'makawoni o graten', d:'Pâtes gratinées au fromage fondant, dorées au four. Les enfants comme les grands en redemandent.', img:'mac-cheese'},
     {k:'Lasagne à la viande', kr:'gratinée au four', d:'Lasagne à la viande et à la sauce tomate, sous une épaisse couche de fromage doré.', img:'lasagne'},
-    {k:'Lasagne végé', kr:'sans viande', d:'Toute la gourmandise de la lasagne gratinée, en version végétarienne.', img:'lasagne-2', badge:'Végé'}
+    {k:'Lasagne végé', kr:'sans viande', d:'Toute la gourmandise de la lasagne gratinée, en version végétarienne.', img:'lasagne-vege', badge:'Végé', illus:true}
   ],
   salades: [
     {k:'Salade verte', kr:'tomates et oignons', d:'Laitue croquante, tomates, carottes et oignons rouges, montée en grand plateau.', img:'salade-verte'},
@@ -556,7 +564,7 @@ function rendre(cat){
   MENU[cat].forEach(p => {
     const el = document.createElement('article');
     el.className = 'plat';
-    const fig = p.img ? `<figure><img src="img/nad/${p.img}.jpg" alt="${p.k}" loading="lazy" style="object-position:${p.pos||'50% 50%'}">${p.badge?`<span class="badge">${p.badge}</span>`:''}</figure>`
+    const fig = p.img ? `<figure><img src="img/nad/${p.img}.jpg" alt="${p.k}" loading="lazy" style="object-position:${p.pos||'50% 50%'}">${p.badge?`<span class="badge">${p.badge}</span>`:''}${p.illus?'<span class="illus">Photo d\'illustration</span>':''}</figure>`
                       : `<figure class="vide"><span>${p.k}</span><small>Photo à venir</small></figure>`;
     el.innerHTML = `${fig}
       <div class="corps"><h3>${p.k}</h3><span class="kr">${p.kr}</span><p>${p.d}</p>
