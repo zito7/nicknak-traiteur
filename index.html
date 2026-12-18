@@ -7,7 +7,7 @@
 <meta name="description" content="Nicknak Traiteur : cuisine haïtienne et location de matériel pour mariages, baptêmes, anniversaires, réceptions, funérailles et événements corporatifs à Montréal et environs. 514-566-5512.">
 <meta property="og:title" content="Nicknak Traiteur | La différence">
 <meta property="og:description" content="Cuisine haïtienne et arts de la table pour vos événements, à Montréal et environs.">
-<meta property="og:image" content="img/plats.jpg">
+<meta property="og:image" content="img/menu/macaroni.jpg">
 <meta name="theme-color" content="#f2f1ea">
 <link rel="icon" href="img/logo.jpg">
 <link rel="preload" href="fonts/cormorant.woff2" as="font" type="font/woff2" crossorigin>
@@ -277,13 +277,13 @@ footer{background:var(--encre);color:#b9c4ba;padding:5rem 0 2.2rem;overflow:hidd
     <h1 class="mot" aria-label="Nicknak"><span>N</span><span>i</span><span>c</span><span>k</span><span>n</span><span>a</span><span>k</span></h1>
     <figure>
       <div class="panorama diapo" aria-roledescription="diaporama" aria-label="Plats haïtiens">
-        <img class="on" src="img/menu/griot.jpg" alt="Griot, bananes pesées et pikliz" style="object-position:50% 55%">
+        <img class="on" src="img/menu/macaroni.jpg" alt="Makawoni o graten, macaroni gratiné" style="object-position:50% 50%">
         <img src="img/menu/rizkole.jpg" alt="Diri kole ak pwa avec poulet" style="object-position:50% 40%">
         <img src="img/menu/poul.jpg" alt="Poul an sòs, poulet en sauce créole" style="object-position:50% 50%">
-        <img src="img/menu/bouyon.jpg" alt="Bouyon haïtien aux légumes et boulettes" style="object-position:50% 50%">
+        <img src="img/menu/dinde.jpg" alt="Dinde dorée" style="object-position:50% 50%">
         <div class="diapo-points" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
       </div>
-      <figcaption class="sous-panorama"><span>Montréal et environs</span><span class="diapo-nom">Griot, bannann peze, pikliz</span></figcaption>
+      <figcaption class="sous-panorama"><span>Montréal et environs</span><span class="diapo-nom">Makawoni o graten</span></figcaption>
     </figure>
   </div>
 
@@ -294,7 +294,7 @@ footer{background:var(--encre);color:#b9c4ba;padding:5rem 0 2.2rem;overflow:hidd
     </div>
   </section>
 
-  <div class="defile" aria-hidden="true"><div class="defile-piste"><span>Griot ✦ Diri kole ak pwa ✦ Bannann peze ✦ Pikliz ✦ Poul an sòs ✦ Bouyon ✦ Tchaka ✦ Espageti ✦ Dous makos ✦ </span><span>Griot ✦ Diri kole ak pwa ✦ Bannann peze ✦ Pikliz ✦ Poul an sòs ✦ Bouyon ✦ Tchaka ✦ Espageti ✦ Dous makos ✦ </span></div></div>
+  <div class="defile" aria-hidden="true"><div class="defile-piste"><span>Tasso bèf ✦ Kodenn ✦ Diri kole ak pwa ✦ Makawoni o graten ✦ Lazanya ✦ Bannann peze ✦ Pikliz ✦ Poul an sòs ✦ Bouyon ✦ Dous makos ✦ </span><span>Tasso bèf ✦ Kodenn ✦ Diri kole ak pwa ✦ Makawoni o graten ✦ Lazanya ✦ Bannann peze ✦ Pikliz ✦ Poul an sòs ✦ Bouyon ✦ Dous makos ✦ </span></div></div>
 
   <section id="menu" class="menu-ht">
     <div class="cadre">
@@ -303,14 +303,15 @@ footer{background:var(--encre);color:#b9c4ba;padding:5rem 0 2.2rem;overflow:hidd
         <p class="chapo">Les classiques des fêtes haïtiennes. Ajoutez vos plats préférés à votre buffet, puis envoyez votre demande à Nadeige.</p>
       </div>
       <div class="onglets" role="tablist" aria-label="Catégories du menu">
-        <button role="tab" aria-selected="true" data-cat="plats">Plats</button>
+        <button role="tab" aria-selected="true" data-cat="viandes">Viandes</button>
+        <button role="tab" aria-selected="false" data-cat="riz">Riz et gratins</button>
         <button role="tab" aria-selected="false" data-cat="acc">Accompagnements</button>
         <button role="tab" aria-selected="false" data-cat="soupes">Soupes</button>
         <button role="tab" aria-selected="false" data-cat="douceurs">Douceurs</button>
       </div>
       <div class="menu-grille">
         <ul class="plats-liste" id="plats-liste" role="tabpanel"></ul>
-        <figure class="apercu" aria-hidden="true"><div class="apercu-cadre"><img id="apercu-img" src="img/menu/griot.jpg" alt=""></div><figcaption id="apercu-txt">Griot</figcaption></figure>
+        <figure class="apercu" aria-hidden="true"><div class="apercu-cadre"><img id="apercu-img" src="img/menu/tasso.jpg" alt=""></div><figcaption id="apercu-txt">Tasso bèf</figcaption></figure>
       </div>
       <p class="indicatif">Photos d'illustration. Menu indicatif : chaque buffet se compose sur mesure avec Nadeige.</p>
     </div>
@@ -442,7 +443,11 @@ footer{background:var(--encre);color:#b9c4ba;padding:5rem 0 2.2rem;overflow:hidd
     <details class="credits" id="credits"><summary>Crédits photos</summary>
       <p>Les photos du menu sont des photos d'illustration provenant de Wikimedia Commons, recadrées et redimensionnées. Elles ne montrent pas les plats de Nicknak Traiteur.</p>
       <ul>
-        <li>Griot : Lëa-Kim Châteauneuf, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li>Bannann peze (recadrée) : Lëa-Kim Châteauneuf, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li>Tasso bèf : Ceeseven, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li>Kodenn : Mark Miller, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li>Lazanya : SamkelisiweNkosi, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
+        <li>Makawoni o graten : Scott Veg, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
         <li>Poul an sòs, Pikliz : Aliceba, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
         <li>Diri kole ak pwa : Elischa Joseph, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
         <li>Bouyon, Tchaka : LittleT889, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></li>
@@ -464,7 +469,7 @@ nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.
 /* Diaporama */
 (() => {
   const imgs=[...document.querySelectorAll('.diapo img')], pts=[...document.querySelectorAll('.diapo-points i')], nom=document.querySelector('.diapo-nom');
-  const noms=['Griot, bannann peze, pikliz','Diri kole ak pwa','Poul an sòs','Bouyon'];
+  const noms=['Makawoni o graten','Diri kole ak pwa','Poul an sòs','Kodenn'];
   let i=0;
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   setInterval(() => {
@@ -477,14 +482,19 @@ nav.addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.
 
 /* Menu haïtien */
 const MENU = {
-  plats: [
-    {k:'Griot', fr:'porc frit', d:'Porc mariné aux agrumes et à l\'épis, puis frit jusqu\'à être croustillant. Le roi de la table.', img:'griot'},
-    {k:'Poul an sòs', fr:'poulet en sauce', d:'Poulet mijoté dans une sauce créole aux oignons, aux poivrons et à l\'épis.', img:'poul'},
+  viandes: [
+    {k:'Tasso bèf', fr:'tassot de bœuf', d:'Cubes de bœuf marinés au citron, à l\'orange amère et à l\'épis, bouillis puis frits jusqu\'à être dorés. Servis avec bannann peze, pikliz et sòs ti malis.', img:'tasso'},
+    {k:'Kodenn', fr:'dinde', d:'Dinde marinée à l\'épis, cuite doucement puis dorée, en sauce créole. Un incontournable des fêtes.', img:'dinde'},
+    {k:'Poul an sòs', fr:'poulet en sauce', d:'Poulet mijoté dans une sauce créole aux oignons, aux poivrons et à l\'épis.', img:'poul'}
+  ],
+  riz: [
     {k:'Diri kole ak pwa', fr:'riz collé aux haricots', d:'Le riz aux haricots de toutes les fêtes, cuit avec les épices.', img:'rizkole'},
+    {k:'Makawoni o graten', fr:'macaroni au gratin', d:'Rigatoni au lait évaporé, aux poivrons, aux oignons et au fromage, gratinés au four jusqu\'à former des carrés dorés.', img:'macaroni'},
+    {k:'Lazanya', fr:'lasagne', d:'Lasagne généreuse à la viande assaisonnée, sauce tomate et fromage gratiné.', img:'lasagne'},
     {k:'Espageti', fr:'spaghetti haïtien', d:'Spaghetti sautés aux saucisses, à la tomate et au piment.', img:'spaghetti'}
   ],
   acc: [
-    {k:'Bannann peze', fr:'bananes pesées', d:'Bananes plantains frites deux fois, écrasées et dorées.', img:'griot'},
+    {k:'Bannann peze', fr:'bananes pesées', d:'Bananes plantains frites deux fois, écrasées et dorées.', img:'bannann'},
     {k:'Pikliz', fr:'condiment pimenté', d:'Chou, carottes et piment marinés au vinaigre. Le croquant qui réveille chaque bouchée.', img:'pikliz'}
   ],
   soupes: [
@@ -527,7 +537,7 @@ function basculer(k){
   chL.innerHTML = '';
   choix.forEach(x => { const b = document.createElement('button'); b.type='button'; b.textContent = x + ' ×'; b.setAttribute('aria-label', 'Retirer ' + x); b.onclick = () => { basculer(x); rendre(document.querySelector('.onglets [aria-selected=true]').dataset.cat); }; chL.appendChild(b); });
 }
-rendre('plats');
+rendre('viandes');
 const obsResa = new IntersectionObserver(([e]) => { plateau.style.visibility = e.isIntersecting ? 'hidden' : ''; });
 obsResa.observe(document.getElementById('reserver'));
 
