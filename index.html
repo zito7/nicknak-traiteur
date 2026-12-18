@@ -10,10 +10,12 @@
 <meta property="og:image" content="img/affiche.jpg">
 <meta name="theme-color" content="#0f3b26">
 <link rel="icon" href="img/logo.jpg">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,900;1,9..144,400;1,9..144,600&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:Fraunces;src:url(fonts/fraunces.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:"DM Sans";src:url(fonts/dm-sans.woff2) format("woff2");font-weight:100 1000;font-style:normal;font-display:swap}
+@font-face{font-family:"Dancing Script";src:url(fonts/dancing-script.woff2) format("woff2");font-weight:700;font-style:normal;font-display:swap}
 :root{
   --foret:#0f3b26;
   --feuille:#1f6b45;
@@ -413,7 +415,7 @@ footer{background:var(--foret);color:#cfe2d6;padding:2rem 0 2.5rem}
           <button type="button" class="btn btn-wa" data-via="wa"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.1.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3z"/></svg>Envoyer par WhatsApp</button>
           <button type="button" class="btn btn-or" data-via="mail">Envoyer par courriel</button>
         </div>
-        <p class="note">Votre demande s'ouvre dans WhatsApp ou dans votre courriel, déjà rédigée. Il ne reste qu'à l'envoyer.</p>
+        <p class="note">Votre demande s'ouvre dans WhatsApp ou dans votre courriel, déjà rédigée. Il ne reste qu'à l'envoyer. Le site n'enregistre rien : voir notre <a href="confidentialite.html">politique de confidentialité</a>.</p>
       </form>
     </div>
   </div>
@@ -428,7 +430,7 @@ footer{background:var(--foret);color:#cfe2d6;padding:2rem 0 2.5rem}
       <div><h4>Nous joindre</h4><p><a href="tel:+15145665512">514-566-5512</a><br><a href="mailto:nicknaktraiteur@yahoo.com">nicknaktraiteur@yahoo.com</a><br><a href="https://wa.me/15145665512" target="_blank" rel="noopener">WhatsApp</a></p></div>
       <div><h4>Nos services</h4><p>Service traiteur haïtien<br>Location de matériel<br>Montréal et environs</p></div>
     </div>
-    <p class="droits">© <span id="an"></span> Nicknak Traiteur. Merci de votre confiance ♡</p>
+    <p class="droits">© <span id="an"></span> Nicknak Traiteur. Merci de votre confiance ♡ · <a href="confidentialite.html">Confidentialité</a></p>
   </div>
 </footer>
 
